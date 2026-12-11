@@ -4,7 +4,7 @@ An end-to-end marketing analytics project: raw ad data in PostgreSQL, a single a
 
 **[Open the live dashboard on Tableau Public](https://public.tableau.com/views/project2_17958889815250/MarketingPerformanceDashboard_?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-![Dashboard preview](screenshots/dashboard.png)
+![Dashboard preview](dashboard.png)
 
 ## Business goal
 
