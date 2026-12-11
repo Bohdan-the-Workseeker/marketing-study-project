@@ -62,12 +62,9 @@ PostgreSQL, SQL (CTE, JOIN, UNION ALL, COALESCE, regex, custom function), DBeave
 ```
 .
 ├── README.md
-├── sql/
-│   └── marketing_dashboard.sql
-├── data/
-│   └── marketing_dataset.csv
-└── screenshots/
-    └── dashboard.png
+├── marketing_dashboard.sql
+├── marketing_dataset.csv
+└── dashboard.png
 ```
 
 ## Notes
